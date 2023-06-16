@@ -1,4 +1,3 @@
-# obkv-table-client-go 接口说明与使用
 ## 创建客户端实例
 ``` go
 func NewClient(
