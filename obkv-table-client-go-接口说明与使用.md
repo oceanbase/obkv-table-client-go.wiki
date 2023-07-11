@@ -693,7 +693,6 @@ type BatchExecutor interface {
 - AddAppendOp: 添加append操作
 - AddDeleteOp: 添加delete操作
 - AddGetOp: 添加get操作
-- SetIsAtomic: 设置当前的批量操作是否是原子的，默认为true，代表批量操作里面只有有一个操作失败了就会终止执行，返回错误；当设置为false时，即使出错了也会继续执行后续的操作
 - Execute: 执行批量操作，执行的结果为BatchOperationResult
 ``` go
 type BatchOperationResult interface {
