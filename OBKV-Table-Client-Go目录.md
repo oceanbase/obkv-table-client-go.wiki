@@ -5,3 +5,4 @@
 4. [批量操作说明](https://github.com/oceanbase/obkv-table-client-go/wiki/%E6%89%B9%E9%87%8F%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
 5. [Query说明](https://github.com/oceanbase/obkv-table-client-go/wiki/Query%E8%AF%B4%E6%98%8E)
 6. [Aggregation功能说明](https://github.com/oceanbase/obkv-table-client-go/wiki/Aggregation%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
+7. [Filter说明](https://github.com/oceanbase/obkv-table-client-go/wiki/Filter%E8%AF%B4%E6%98%8E)
