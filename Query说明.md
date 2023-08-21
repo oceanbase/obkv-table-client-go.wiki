@@ -1,4 +1,4 @@
-# Query接口说明
+# Query说明
 部分版本的Server可能不支持某些可选参数
 
 ## 获取Query迭代器
